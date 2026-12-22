@@ -10,7 +10,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.get('/health', (_, res) => res.json({ ok: true }));
 
 const games = new Map();
-const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 const REPORT_WINDOW_MS = 8000; // how long runners have to send a fresh GPS fix
 const MAX_PLAYERS = 30;
 
